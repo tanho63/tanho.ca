@@ -103,6 +103,13 @@ collections:
       - { label: Date, name: date, widget: datetime, date_format: YYYY-MM-DD, time_format: false }
       - { label: Location, name: location, widget: string, required: false }
       - {
+          label: "Custom URL",
+          name: url,
+          widget: string,
+          required: false,
+          hint: "Overrides the entry's URL path, e.g. /now",
+        }
+      - {
           label: Tags,
           name: tags,
           widget: list,
